@@ -87,8 +87,6 @@ I received guidance from the Head of IT Support and Systems during development a
 
 This repository documents the project as part of my professional portfolio. The original tool is for internal use; corporate source code, executables, diagnostic logs, and company-specific configurations are not distributed here.
 
-Version 3.4 refers to the internal deployment, not a publicly available download.
-
 ---
 
 Sebastián Ávila · [GitHub profile](https://github.com/sebastianavila-6161)
