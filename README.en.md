@@ -6,7 +6,7 @@
 
 It was my first automation project during my internship at WallPartners, within the IT Support and Systems team. Following this experience, my supervisor suggested developing a similar solution for printing incidents, which led to [Print Spooler Manager](https://github.com/sebastianavila-6161/print-spooler-manager).
 
-**Platform:** Windows · **Primary technology:** C# / .NET 10 · **Status:** v3.5 deployed internally
+**Platform:** Windows · **Primary technology:** C# / .NET 10 · **Status:** v3.4 deployed internally
 
 ![Wi-Fi Repair Tool home screen](assets/screenshots/home.webp)
 
