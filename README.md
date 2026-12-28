@@ -10,8 +10,6 @@ Fue mi primer proyecto de automatización durante mi pasantía en WallPartners, 
 
 ![Pantalla principal de Reparador Wi-Fi](assets/screenshots/home.webp)
 
-*La interfaz de las capturas conserva la etiqueta v3.4. La versión final desplegada fue la v3.5.*
-
 ## Problema
 
 En algunos equipos Windows, el adaptador inalámbrico deja de funcionar correctamente o desaparece de las opciones de conectividad. Una de las intervenciones habituales de soporte consiste en deshabilitar y volver a habilitar el dispositivo, lo que requiere comprobar su estado y disponer de permisos administrativos.
