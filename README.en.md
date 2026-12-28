@@ -10,8 +10,6 @@ It was my first automation project during my internship at WallPartners, within 
 
 ![Wi-Fi Repair Tool home screen](assets/screenshots/home.webp)
 
-*The screenshots retain the v3.4 label in the interface. Version 3.5 was the final internal deployment.*
-
 ## Problem
 
 On some Windows computers, the wireless adapter stops working properly or disappears from the available connectivity options. A common IT support intervention is to disable and re-enable the device, which requires checking its state and having appropriate administrative permissions.
@@ -89,7 +87,7 @@ I received guidance from the Head of IT Support and Systems during development a
 
 This repository documents the project as part of my professional portfolio. The original tool is for internal use; corporate source code, executables, diagnostic logs, and company-specific configurations are not distributed here.
 
-Version 3.5 refers to the internal deployment, not a publicly available download.
+Version 3.4 refers to the internal deployment, not a publicly available download.
 
 ---
 
