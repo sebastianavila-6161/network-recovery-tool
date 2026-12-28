@@ -6,7 +6,7 @@
 
 Fue mi primer proyecto de automatización durante mi pasantía en WallPartners, dentro del área de Soporte y Sistemas. A partir de esta experiencia, mi jefe me propuso desarrollar una solución similar para las incidencias de impresión, lo que dio origen a [Print Spooler Manager](https://github.com/sebastianavila-6161/print-spooler-manager).
 
-**Plataforma:** Windows · **Tecnología principal:** C# / .NET 10 · **Estado:** v3.5 desplegada internamente
+**Plataforma:** Windows · **Tecnología principal:** C# / .NET 10 · **Estado:** v3.4 desplegada internamente
 
 ![Pantalla principal de Reparador Wi-Fi](assets/screenshots/home.webp)
 
