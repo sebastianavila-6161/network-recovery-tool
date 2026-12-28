@@ -87,8 +87,6 @@ Durante el desarrollo y las pruebas recibí orientación del jefe de Soporte y S
 
 Este repositorio documenta el proyecto como parte de mi portafolio profesional. La herramienta original es de uso interno; aquí no se distribuyen el código fuente corporativo, los ejecutables, los registros de diagnóstico ni las configuraciones de la empresa.
 
-La versión 3.4 corresponde al despliegue interno, no a una versión pública disponible para descargar.
-
 ---
 
 Sebastián Ávila · [Perfil de GitHub](https://github.com/sebastianavila-6161)
